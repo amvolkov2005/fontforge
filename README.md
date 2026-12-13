@@ -123,3 +123,4 @@ Open Element > Font Info, go to the Lookups tab, and create a GSUB lookup with t
 FontForge is an open-source project distributed under the GNU GPL. Windows builds are provided by the FontForge project. Python is a separate project under its own license. All trademarks belong to their respective owners.
 
 <!-- m:43d76b447c -->
+
